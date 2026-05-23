@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Hydrostreamzhubs/bloxfruitV7/refs/heads/main/Update.V7"))()
